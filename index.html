@@ -11,9 +11,11 @@
 <link rel="canonical" href="https://github.io">
 
 <!-- Custom Logo & Google Search Favicon -->
-<link rel="icon" type="image/png" sizes="192x192" href="logo.png">
-<link rel="icon" type="image/png" sizes="48x48" href="logo.png">
-<link rel="apple-touch-icon" href="logo.png">
+<link rel="shortcut icon" href="https://github.io" type="image/png">
+<link rel="icon" type="image/png" sizes="48x48" href="https://github.io">
+<link rel="icon" type="image/png" sizes="96x96" href="https://github.io">
+<link rel="icon" type="image/png" sizes="192x192" href="https://github.io">
+<link rel="apple-touch-icon" href="https://github.io">
 
 <!-- Google Search Console & Bing Verification -->
 <meta name="google-site-verification" content="9MggPv5oxvSOmb9Wq8_h5lpvO9yhotFj64CHtltauuc">
@@ -167,14 +169,14 @@ function logoSources(game) {
     const rootDomain = host.replace(/^www\./, '');
     const rootOrigin = u.protocol + '//' + rootDomain;
     return [
+      origin + '/logo.png',
       origin + '/apple-touch-icon.png',
       origin + '/android-chrome-512x512.png',
       origin + '/android-chrome-192x192.png',
       origin + '/favicon-512x512.png',
-      origin + '/logo.png',
       origin + '/favicon.png',
-      rootOrigin + '/apple-touch-icon.png',
       rootOrigin + '/logo.png',
+      rootOrigin + '/apple-touch-icon.png',
       'https://google.com' + encodeURIComponent(host) + '&sz=256',
       'https://google.com' + encodeURIComponent(rootDomain) + '&sz=256',
       'https://duckduckgo.com' + encodeURIComponent(host) + '.ico',
@@ -228,3 +230,4 @@ render();
 </script>
 </body>
 </html>
+
